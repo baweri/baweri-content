@@ -1,543 +1,546 @@
 {
   "id": 7004,
   "title": "Kela Mirovê Misilman",
-  "version": 1,
-  "ref": "fb0153768f3b1d1f1103ff4329efea78e5fe1a80",
+  "version": 2,
   "chapters": [
     {
       "n": 1,
-      "title": "Pêşgotin"
+      "title": "Pêşgotina wergêr"
     },
     {
       "n": 2,
-      "title": "Fezîleta zikirkirina Xwedê"
+      "title": "Pêşgotin"
     },
     {
       "n": 3,
-      "title": "Li nik şiyarbûna ji xewê"
+      "title": "Fezîleta zikirkirina Xwedê"
     },
     {
       "n": 4,
-      "title": "Li nik cilvergirtinê"
+      "title": "Li nik şiyarbûna ji xewê"
     },
     {
       "n": 5,
-      "title": "Li nik wergirtina cilek nû"
+      "title": "Li nik cilvergirtinê"
     },
     {
       "n": 6,
-      "title": "Ji bona yê ku cileke nû li xwe ke"
+      "title": "Li nik wergirtina cilek nû"
     },
     {
       "n": 7,
-      "title": "Li nik ciljixwekirinê"
+      "title": "Ji bona yê ku cileke nû li xwe ke"
     },
     {
       "n": 8,
-      "title": "Li cem çûyîna destavxaneyê"
+      "title": "Li nik ciljixwekirinê"
     },
     {
       "n": 9,
-      "title": "Derketina ji destavxaneyê"
+      "title": "Li cem çûyîna destavxaneyê"
     },
     {
       "n": 10,
-      "title": "Duayê li nik destnimêjgirtinê"
+      "title": "Derketina ji destavxaneyê"
     },
     {
       "n": 11,
-      "title": "Piştî destnimêjgirtinê"
+      "title": "Duayê li nik destnimêjgirtinê"
     },
     {
       "n": 12,
-      "title": "Li nik derketina ji malê"
+      "title": "Piştî destnimêjgirtinê"
     },
     {
       "n": 13,
-      "title": "Laveya li nik ketina hundir"
+      "title": "Li nik derketina ji malê"
     },
     {
       "n": 14,
-      "title": "Li nik çûna mizgeftê"
+      "title": "Laveya li nik ketina hundir"
     },
     {
       "n": 15,
-      "title": "Li nik ketina mizgeftê"
+      "title": "Li nik çûna mizgeftê"
     },
     {
       "n": 16,
-      "title": "Li nik ji derkertina ji mizgeftê"
+      "title": "Li nik ketina mizgeftê"
     },
     {
       "n": 17,
-      "title": "Zikrê li nik bang (azan)ê"
+      "title": "Li nik ji derkertina ji mizgeftê"
     },
     {
       "n": 18,
-      "title": "Du’aya piştî tekbîra niyetê"
+      "title": "Zikrê li nik bang (azan)ê"
     },
     {
       "n": 19,
-      "title": "Zikrê di rikû’ê de"
+      "title": "Du’aya piştî tekbîra niyetê"
     },
     {
       "n": 20,
-      "title": "Li nik rabûna ji rikû’ê"
+      "title": "Zikrê di rikû’ê de"
     },
     {
       "n": 21,
-      "title": "Zikrê di secdê de"
+      "title": "Li nik rabûna ji rikû’ê"
     },
     {
       "n": 22,
-      "title": "Di navbera herdû secdeyan de"
+      "title": "Zikrê di secdê de"
     },
     {
       "n": 23,
-      "title": "Di secdebirina xwendina Qur’anê"
+      "title": "Di navbera herdû secdeyan de"
     },
     {
       "n": 24,
-      "title": "Ettehiyatû"
+      "title": "Di secdebirina xwendina Qur’anê"
     },
     {
       "n": 25,
-      "title": "Piştî Ettehiyatû"
+      "title": "Ettehiyatû"
     },
     {
       "n": 26,
-      "title": "Di berî silavê de"
+      "title": "Piştî Ettehiyatû"
     },
     {
       "n": 27,
-      "title": "Piştî silavê"
+      "title": "Di berî silavê de"
     },
     {
       "n": 28,
-      "title": "Du’aya îstîxareyê"
+      "title": "Piştî silavê"
     },
     {
       "n": 29,
-      "title": "Zikrê sibe û êvarê"
+      "title": "Du’aya îstîxareyê"
     },
     {
       "n": 30,
-      "title": "Zikrê li nik razanê"
+      "title": "Zikrê sibe û êvarê"
     },
     {
       "n": 31,
-      "title": "Dema mirov xwe ji teniştekê wergerîne ser tenişta dî"
+      "title": "Zikrê li nik razanê"
     },
     {
       "n": 32,
-      "title": "Ji bona yê di xew de bibizde"
+      "title": "Dema mirov xwe ji teniştekê wergerîne ser tenişta dî"
     },
     {
       "n": 33,
-      "title": "Ji bona yê kabûs pêlê ke yan xewneke nexweş bibîne"
+      "title": "Ji bona yê di xew de bibizde"
     },
     {
       "n": 34,
-      "title": "Du’aya Qunûtê"
+      "title": "Ji bona yê kabûs pêlê ke yan xewneke nexweş bibîne"
     },
     {
       "n": 35,
-      "title": "Piştî silava nimêja witir"
+      "title": "Du’aya Qunûtê"
     },
     {
       "n": 36,
-      "title": "Laveya li nik xemgînîyê"
+      "title": "Piştî silava nimêja witir"
     },
     {
       "n": 37,
-      "title": "Ji bo rabûna û tengezariyê"
+      "title": "Laveya li nik xemgînîyê"
     },
     {
       "n": 38,
-      "title": "Du’aya li hember neyaran yan jî zordaran"
+      "title": "Ji bo rabûna û tengezariyê"
     },
     {
       "n": 39,
-      "title": "Yê ku ji zulma padîşaha bitirse"
+      "title": "Du’aya li hember neyaran yan jî zordaran"
     },
     {
       "n": 40,
-      "title": "Li hember dijminan"
+      "title": "Yê ku ji zulma padîşaha bitirse"
     },
     {
       "n": 41,
-      "title": "Du’aya yê ku ji civatekê bitirse"
+      "title": "Li hember dijminan"
     },
     {
       "n": 42,
-      "title": "Laveya ê ku di baweriya xwe de biguman bikeve"
+      "title": "Du’aya yê ku ji civatekê bitirse"
     },
     {
       "n": 43,
-      "title": "Ji bona dayîna deyn"
+      "title": "Laveya ê ku di baweriya xwe de biguman bikeve"
     },
     {
       "n": 44,
-      "title": "Ji bona tasewasa di nav nimêjê û xwendina Qur’anê de"
+      "title": "Ji bona dayîna deyn"
     },
     {
       "n": 45,
-      "title": "Dema tiştek li mirov zor bê"
+      "title": "Ji bona tasewasa di nav nimêjê û xwendina Qur’anê de"
     },
     {
       "n": 46,
-      "title": "Dema mirov guneha bike"
+      "title": "Dema tiştek li mirov zor bê"
     },
     {
       "n": 47,
-      "title": "Ji bona mirov şeytan û tasewasa wî ji xwe dûr bike"
+      "title": "Dema mirov guneha bike"
     },
     {
       "n": 48,
-      "title": "Dema tiştek bi mirov xweş neyê yan ya ku mirov bixwaze, pêk neyê"
+      "title": "Ji bona mirov şeytan û tasewasa wî ji xwe dûr bike"
     },
     {
       "n": 49,
-      "title": "Yê ku zarok jê re çêbibe"
+      "title": "Dema tiştek bi mirov xweş neyê yan ya ku mirov bixwaze, pêk neyê"
     },
     {
       "n": 50,
-      "title": "Ji bo parastina zarokê"
+      "title": "Yê ku zarok jê re çêbibe"
     },
     {
       "n": 51,
-      "title": "Li nik serdana nexweşan"
+      "title": "Ji bo parastina zarokê"
     },
     {
       "n": 52,
-      "title": "Xêra serdana nexweşan"
+      "title": "Li nik serdana nexweşan"
     },
     {
       "n": 53,
-      "title": "Ê ku ji jiyanê bêhêvî bibe"
+      "title": "Xêra serdana nexweşan"
     },
     {
       "n": 54,
-      "title": "Serwextkirina yê di ber mirinê de"
+      "title": "Ê ku ji jiyanê bêhêvî bibe"
     },
     {
       "n": 55,
-      "title": "Dema musîbetek bê serê mirov"
+      "title": "Serwextkirina yê di ber mirinê de"
     },
     {
       "n": 56,
-      "title": "Dema mirov çavê mirî bigre"
+      "title": "Dema musîbetek bê serê mirov"
     },
     {
       "n": 57,
-      "title": "Du’aya di nav nimêja li ser mirî"
+      "title": "Dema mirov çavê mirî bigre"
     },
     {
       "n": 58,
-      "title": "Du’aya di nimêja ser zaroka mirî"
+      "title": "Du’aya di nav nimêja li ser mirî"
     },
     {
       "n": 59,
-      "title": "Sersaxiya malbata yê mirî"
+      "title": "Du’aya di nimêja ser zaroka mirî"
     },
     {
       "n": 60,
-      "title": "Dema mirov mirî têxê gorê"
+      "title": "Sersaxiya malbata yê mirî"
     },
     {
       "n": 61,
-      "title": "Du’aya piştî veşartina mirî"
+      "title": "Dema mirov mirî têxê gorê"
     },
     {
       "n": 62,
-      "title": "Serdana goristanê"
+      "title": "Du’aya piştî veşartina mirî"
     },
     {
       "n": 63,
-      "title": "Dema ba gur bibe"
+      "title": "Serdana goristanê"
     },
     {
       "n": 64,
-      "title": "Li nik dengdana ‘ewra"
+      "title": "Dema ba gur bibe"
     },
     {
       "n": 65,
-      "title": "Du’aya xwestina baranê"
+      "title": "Li nik dengdana ‘ewra"
     },
     {
       "n": 66,
-      "title": "Li nik hatina baranê"
+      "title": "Du’aya xwestina baranê"
     },
     {
       "n": 67,
-      "title": "Piştî hatina baranê"
+      "title": "Li nik hatina baranê"
     },
     {
       "n": 68,
-      "title": "Du’aya belavbûna ‘ewra"
+      "title": "Piştî hatina baranê"
     },
     {
       "n": 69,
-      "title": "Li nik dîtina hîva yekşevî"
+      "title": "Du’aya belavbûna ‘ewra"
     },
     {
       "n": 70,
-      "title": "Li cem fitarvekirinê"
+      "title": "Li nik dîtina hîva yekşevî"
     },
     {
       "n": 71,
-      "title": "Li nik destpêka xwarinê"
+      "title": "Li cem fitarvekirinê"
     },
     {
       "n": 72,
-      "title": "Di piştî xwarinê de"
+      "title": "Li nik destpêka xwarinê"
     },
     {
       "n": 73,
-      "title": "Du’aya mêvan ji ma’zulvan re"
+      "title": "Di piştî xwarinê de"
     },
     {
       "n": 74,
-      "title": "Ji bona yê ku avê bidê mirov"
+      "title": "Du’aya mêvan ji ma’zulvan re"
     },
     {
       "n": 75,
-      "title": "Ji bona yê xwarina fitarê bide"
+      "title": "Ji bona yê ku avê bidê mirov"
     },
     {
       "n": 76,
-      "title": "Yê birojî jibo xwarinê bête gazîkirin"
+      "title": "Ji bona yê xwarina fitarê bide"
     },
     {
       "n": 77,
-      "title": "Dema peyveke nexweş ji yê birojî re bê gotin"
+      "title": "Yê birojî jibo xwarinê bête gazîkirin"
     },
     {
       "n": 78,
-      "title": "Li nik dîtina mêweyê salê yê pêşî"
+      "title": "Dema peyveke nexweş ji yê birojî re bê gotin"
     },
     {
       "n": 79,
-      "title": "Li cem pişkandinê"
+      "title": "Li nik dîtina mêweyê salê yê pêşî"
     },
     {
       "n": 80,
-      "title": "Dema yê gawir bipişke"
+      "title": "Li cem pişkandinê"
     },
     {
       "n": 81,
-      "title": "Ji bona yê zewacê"
+      "title": "Dema yê gawir bipişke"
     },
     {
       "n": 82,
-      "title": "Du’aya yê ku dizewice yan jî heywanekî dikire"
+      "title": "Ji bona yê zewacê"
     },
     {
       "n": 83,
-      "title": "Dema mirov here livîna kebaniya xwe"
+      "title": "Du’aya yê ku dizewice yan jî heywanekî dikire"
     },
     {
       "n": 84,
-      "title": "Du’aya li nik hêrsbûnê"
+      "title": "Dema mirov here livîna kebaniya xwe"
     },
     {
       "n": 85,
-      "title": "Du’aya dema mirov yekî xwedan mûsîbet bibîne"
+      "title": "Du’aya li nik hêrsbûnê"
     },
     {
       "n": 86,
-      "title": "Di her rûniştinê de"
+      "title": "Du’aya dema mirov yekî xwedan mûsîbet bibîne"
     },
     {
       "n": 87,
-      "title": "Kefaretê rûniştina civatê"
+      "title": "Di her rûniştinê de"
     },
     {
       "n": 88,
-      "title": "Yekî ku bêje: Ellah li te bibore"
+      "title": "Kefaretê rûniştina civatê"
     },
     {
       "n": 89,
-      "title": "Ê ku qenciyê bi mirov bike"
+      "title": "Yekî ku bêje: Ellah li te bibore"
     },
     {
       "n": 90,
-      "title": "Du’aya parastina ji şerrê deccal"
+      "title": "Ê ku qenciyê bi mirov bike"
     },
     {
       "n": 91,
-      "title": "Ji yê ku ji mirov re bibêje: «Ez ji bo Xwedê ji te hez dikim»"
+      "title": "Du’aya parastina ji şerrê deccal"
     },
     {
       "n": 92,
-      "title": "Yê ku teklîfa mal û dirav li te bike"
+      "title": "Ji yê ku ji mirov re bibêje: «Ez ji bo Xwedê ji te hez dikim»"
     },
     {
       "n": 93,
-      "title": "Ji bona yê ku di dema hewcedariyê de, deyn bide mirov"
+      "title": "Yê ku teklîfa mal û dirav li te bike"
     },
     {
       "n": 94,
-      "title": "Ji bo mirov nekeve muşrikîtiyê"
+      "title": "Ji bona yê ku di dema hewcedariyê de, deyn bide mirov"
     },
     {
       "n": 95,
-      "title": "Yê ku ji te re bibêje: «Ellah te’ala te bi xêr û bêr bike» tu yê jê re bibêjî"
+      "title": "Ji bo mirov nekeve muşrikîtiyê"
     },
     {
       "n": 96,
-      "title": "Di dema bêoxiriyê de"
+      "title": "Yê ku ji te re bibêje: «Ellah te’ala te bi xêr û bêr bike» tu yê jê re bibêjî"
     },
     {
       "n": 97,
-      "title": "Li nik siwarbûnê"
+      "title": "Di dema bêoxiriyê de"
     },
     {
       "n": 98,
-      "title": "Du’aya seferê (rêwîtî)"
+      "title": "Li nik siwarbûnê"
     },
     {
       "n": 99,
-      "title": "Dema ketina nav gundekî yan bajarekî"
+      "title": "Du’aya seferê (rêwîtî)"
     },
     {
       "n": 100,
-      "title": "Dema mirov bikeve bazargehê"
+      "title": "Dema ketina nav gundekî yan bajarekî"
     },
     {
       "n": 101,
-      "title": "Li nik terpilîna heywana mirov"
+      "title": "Dema mirov bikeve bazargehê"
     },
     {
       "n": 102,
-      "title": "Dema rêwî bixwaze xatir"
+      "title": "Li nik terpilîna heywana mirov"
     },
     {
       "n": 103,
-      "title": "Du’aya yên mayî ji rêwî re"
+      "title": "Dema rêwî bixwaze xatir"
     },
     {
       "n": 104,
-      "title": "Tekbîr û tesbîhên di seferê de"
+      "title": "Du’aya yên mayî ji rêwî re"
     },
     {
       "n": 105,
-      "title": "Gava rêwingî bikeve ber banga sibê"
+      "title": "Tekbîr û tesbîhên di seferê de"
     },
     {
       "n": 106,
-      "title": "Dema li qonaxekê raweste"
+      "title": "Gava rêwingî bikeve ber banga sibê"
     },
     {
       "n": 107,
-      "title": "Dema ji seferê vegere"
+      "title": "Dema li qonaxekê raweste"
     },
     {
       "n": 108,
-      "title": "Li cem rast hatina tiştekî xweş yan nexweş"
+      "title": "Dema ji seferê vegere"
     },
     {
       "n": 109,
-      "title": "Xêra selewatên li ser pêxember"
+      "title": "Li cem rast hatina tiştekî xweş yan nexweş"
     },
     {
       "n": 110,
-      "title": "Silavkirina li her kesî"
+      "title": "Xêra selewatên li ser pêxember"
     },
     {
       "n": 111,
-      "title": "Dema yê ne misilman silav bide"
+      "title": "Silavkirina li her kesî"
     },
     {
       "n": 112,
-      "title": "Dema dîk bang bide û ker bizire"
+      "title": "Dema yê ne misilman silav bide"
     },
     {
       "n": 113,
-      "title": "Ewtîna kûçika bişev"
+      "title": "Dema dîk bang bide û ker bizire"
     },
     {
       "n": 114,
-      "title": "Ji bo kesê ku te seba wî kirî"
+      "title": "Ewtîna kûçika bişev"
     },
     {
       "n": 115,
-      "title": "Dema misilmanek pesnê misilmanekî bide"
+      "title": "Ji bo kesê ku te seba wî kirî"
     },
     {
       "n": 116,
-      "title": "Dema pesnê mirov bête dayîn"
+      "title": "Dema misilmanek pesnê misilmanekî bide"
     },
     {
       "n": 117,
-      "title": "Dema ji bona heccê yan ‘umreyê bikevê ihrama"
+      "title": "Dema pesnê mirov bête dayîn"
     },
     {
       "n": 118,
-      "title": "Du’aya hatina nik riknê berêreş"
+      "title": "Dema ji bona heccê yan ‘umreyê bikevê ihrama"
     },
     {
       "n": 119,
-      "title": "Du’aya di nabeyna riknê yemanî û hecer-ul eswed de"
+      "title": "Du’aya hatina nik riknê berêreş"
     },
     {
       "n": 120,
-      "title": "Du’aya di sekna sefa û merwa yê de"
+      "title": "Du’aya di nabeyna riknê yemanî û hecer-ul eswed de"
     },
     {
       "n": 121,
-      "title": "Du’aya roja ‘Erefeyê"
+      "title": "Du’aya di sekna sefa û merwa yê de"
     },
     {
       "n": 122,
-      "title": "Zikrê li Muzdelifeyê"
+      "title": "Du’aya roja ‘Erefeyê"
     },
     {
       "n": 123,
-      "title": "Li nik keviravêtina cemeratan (kortikê şeytên)"
+      "title": "Zikrê li Muzdelifeyê"
     },
     {
       "n": 124,
-      "title": "Dema ‘ecebmayîn û kêfxweşbûnê de"
+      "title": "Li nik keviravêtina cemeratan (kortikê şeytên)"
     },
     {
       "n": 125,
-      "title": "Dema dilşadiyê de"
+      "title": "Dema ‘ecebmayîn û kêfxweşbûnê de"
     },
     {
       "n": 126,
-      "title": "Dema mirov di canê xwe de bi janekê bihisê"
+      "title": "Dema dilşadiyê de"
     },
     {
       "n": 127,
-      "title": "Du’aya çavpêvedanê"
+      "title": "Dema mirov di canê xwe de bi janekê bihisê"
     },
     {
       "n": 128,
-      "title": "Du’aya dema tirsê de"
+      "title": "Du’aya çavpêvedanê"
     },
     {
       "n": 129,
-      "title": "Dema serjêkirina boraqê de"
+      "title": "Du’aya dema tirsê de"
     },
     {
       "n": 130,
-      "title": "Ji bo pûçkirina deka şeytanên fermanşikên"
+      "title": "Dema serjêkirina boraqê de"
     },
     {
       "n": 131,
-      "title": "Tobedarî û bexşînxwazî"
+      "title": "Ji bo pûçkirina deka şeytanên fermanşikên"
     },
     {
       "n": 132,
-      "title": "Tesbîh, tehmîd, tehlîl, tekbîr"
+      "title": "Tobedarî û bexşînxwazî"
     },
     {
       "n": 133,
-      "title": "Pêxember (s.a.w) çawa Tesbîh dikir?"
+      "title": "Tesbîh, tehmîd, tehlîl, tekbîr"
     },
     {
       "n": 134,
+      "title": "Pêxember (s.a.w) çawa Tesbîh dikir?"
+    },
+    {
+      "n": 135,
       "title": "Hinek numûneyên xêr û toreyên pêxember"
     }
   ]

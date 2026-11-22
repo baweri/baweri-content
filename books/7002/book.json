@@ -1,8 +1,7 @@
 {
   "id": 7002,
-  "title": "Qûtê Axretê",
-  "version": 1,
-  "ref": "fb0153768f3b1d1f1103ff4329efea78e5fe1a80",
+  "title": "Rêbaza Mirovê Bawermend",
+  "version": 2,
   "chapters": [
     {
       "n": 1,
@@ -42,7 +41,7 @@
     },
     {
       "n": 10,
-      "title": "Wudû"
+      "title": "Wudû / avdest"
     },
     {
       "n": 11,
@@ -78,7 +77,7 @@
     },
     {
       "n": 19,
-      "title": "Hinek feydeyên ji hev cuda"
+      "title": "Hinek têgeh û feydeyên ji hev cuda"
     },
     {
       "n": 20,
@@ -90,7 +89,7 @@
     },
     {
       "n": 22,
-      "title": "Dua"
+      "title": "Çend duayên girîng"
     },
     {
       "n": 23,
@@ -98,11 +97,11 @@
     },
     {
       "n": 24,
-      "title": "Çend gotin û kiryarên pir bixêr"
+      "title": "Çend gotin û kiryarên ku xêra wan pir mezin e"
     },
     {
       "n": 25,
-      "title": "Çend rewşên ku kirina wan ne baş e"
+      "title": "Çend rewşên ku derbarê wan de bi nekirinê ferman hatiye kirin"
     },
     {
       "n": 26,

@@ -331,25 +331,25 @@
       "author": "M. Salih Gaborî",
       "language": "ku",
       "category": "ilmihal",
-      "cover": null,
+      "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7001/cover.jpg",
       "hasText": true
     },
     {
       "id": 7002,
-      "title": "Qûtê Axretê",
+      "title": "Rêbaza Mirovê Bawermend",
       "author": "Mele Huseyn Êsî",
       "language": "ku",
       "category": "ilmihal",
-      "cover": null,
+      "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7002/cover.jpg",
       "hasText": true
     },
     {
       "id": 7003,
-      "title": "Tewhîd",
+      "title": "Bingehên Baweriya Îslamê",
       "author": "Mele Huseyn Êsî",
       "language": "ku",
       "category": "ilmihal",
-      "cover": null,
+      "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7003/cover.jpg",
       "hasText": true
     },
     {
@@ -358,7 +358,52 @@
       "author": "Seʿîd el-Qehtanî",
       "language": "ku",
       "category": "hadis",
-      "cover": null,
+      "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7004/cover.jpg",
+      "hasText": true
+    },
+    {
+      "id": 7005,
+      "title": "Reftarên Ne Rewa",
+      "author": "Mele Huseyn Êsî",
+      "language": "ku",
+      "category": "ilmihal",
+      "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7005/cover.jpg",
+      "hasText": true
+    },
+    {
+      "id": 7006,
+      "title": "Sênc û Rewişt",
+      "author": "Mele Huseyn Êsî",
+      "language": "ku",
+      "category": "ilmihal",
+      "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7006/cover.jpg",
+      "hasText": true
+    },
+    {
+      "id": 7007,
+      "title": "Neynika Jiyanê",
+      "author": "Mele Huseyn Êsî",
+      "language": "ku",
+      "category": "ilmihal",
+      "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7007/cover.jpg",
+      "hasText": true
+    },
+    {
+      "id": 7008,
+      "title": "Di Mêzîna Îslamê de: Nasname, Nijad, Ziman, Emanet û Teqwa",
+      "author": "Mele Huseyn Êsî",
+      "language": "ku",
+      "category": "ilmihal",
+      "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7008/cover.jpg",
+      "hasText": true
+    },
+    {
+      "id": 7009,
+      "title": "İslam Nazarında: Kimlik, Soy, Dil, Emanet ve Takva",
+      "author": "Mele Huseyn Êsî",
+      "language": "tr",
+      "category": "ilmihal",
+      "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7009/cover.jpg",
       "hasText": true
     },
     {

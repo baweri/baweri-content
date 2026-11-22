@@ -1,0 +1,456 @@
+{
+  "id": 7007,
+  "title": "Neynika Jiyanê",
+  "version": 1,
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Pêşgotin"
+    },
+    {
+      "n": 2,
+      "title": "Zilamê Nefsmezin û Jina Rûnfiroş",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 3,
+      "title": "Şîreta Ebû Hezim ji Silêmanê Kurê Ebdulmelik re",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 4,
+      "title": "Hukimdarê Zalim û Xortê Biçûk",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 5,
+      "title": "Îman Serê Xwe Ji Zulmê re Natewîne",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 6,
+      "title": "Padîşahê Zalim, Xeratê Hejar û Fezîleta Du’ayê",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 7,
+      "title": "Alim Pêwîst e Azad Be",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 8,
+      "title": "Zilamê Zana û Yê Herî Ehmeq",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 9,
+      "title": "Mezinahiya Omerê Kurê Xettab",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 10,
+      "title": "Heccac û Yê Bedewî",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 11,
+      "title": "Şîrê Çêlekê",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 12,
+      "title": "Kuştina Seîdê Kurê Cûbeyr",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 13,
+      "title": "Behlûl û Harûn Reşîd",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 14,
+      "title": "Bûyera Sosretbexş",
+      "part": "Beşa 1: Edalet, Zulm û Desthilat"
+    },
+    {
+      "n": 15,
+      "title": "Gotina Rast Xelasî ye",
+      "part": "Beşa 2: Rastî, Emanet û Wefa"
+    },
+    {
+      "n": 16,
+      "title": "Gotina Heq Heq e, Kî Bibêje Ne Girîng e",
+      "part": "Beşa 2: Rastî, Emanet û Wefa"
+    },
+    {
+      "n": 17,
+      "title": "Gotina Rast Serfirazî ye",
+      "part": "Beşa 2: Rastî, Emanet û Wefa"
+    },
+    {
+      "n": 18,
+      "title": "Rastî û Emînbûna Pêxemberê Me",
+      "part": "Beşa 2: Rastî, Emanet û Wefa"
+    },
+    {
+      "n": 19,
+      "title": "Yê ku Minarê Bidize, Ew ê Kiras lêke",
+      "part": "Beşa 2: Rastî, Emanet û Wefa"
+    },
+    {
+      "n": 20,
+      "title": "Ceribandina Sê Parzûnan",
+      "part": "Beşa 2: Rastî, Emanet û Wefa"
+    },
+    {
+      "n": 21,
+      "title": "Şikandina Ehd û Peymanê",
+      "part": "Beşa 2: Rastî, Emanet û Wefa"
+    },
+    {
+      "n": 22,
+      "title": "Sehabiyê Xwediyê Du Şahidiyan",
+      "part": "Beşa 2: Rastî, Emanet û Wefa"
+    },
+    {
+      "n": 23,
+      "title": "Xelata Qencî û Rastiyê",
+      "part": "Beşa 2: Rastî, Emanet û Wefa"
+    },
+    {
+      "n": 24,
+      "title": "Zilamê Salih",
+      "part": "Beşa 2: Rastî, Emanet û Wefa"
+    },
+    {
+      "n": 25,
+      "title": "Mirov Bi Xuyê Xwe, Dûpişk Jî Bi Xuyê Xwe",
+      "part": "Beşa 3: Qencî, Rehm û Lêborîn"
+    },
+    {
+      "n": 26,
+      "title": "Qencî Xwediyê Xwe Nas Dike",
+      "part": "Beşa 3: Qencî, Rehm û Lêborîn"
+    },
+    {
+      "n": 27,
+      "title": "Xewna Tirsnak",
+      "part": "Beşa 3: Qencî, Rehm û Lêborîn"
+    },
+    {
+      "n": 28,
+      "title": "Xatirê Qedahek Şîr",
+      "part": "Beşa 3: Qencî, Rehm û Lêborîn"
+    },
+    {
+      "n": 29,
+      "title": "Bişirîneke Piçûk",
+      "part": "Beşa 3: Qencî, Rehm û Lêborîn"
+    },
+    {
+      "n": 30,
+      "title": "Gotineke Bihikmet; Aqil, Mal û Zanîn",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 31,
+      "title": "Kafir e yan Mumîn e?",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 32,
+      "title": "Gotinên Xweş",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 33,
+      "title": "Zilamê Aqilfiroş",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 34,
+      "title": "Kevir Di Cihê Xwe de Giran e",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 35,
+      "title": "Metirsiya Pesindayinê û Hîleyên Nefsê",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 36,
+      "title": "Kî Ya Biqîmet Dizane?",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 37,
+      "title": "Zinhar, Nebe ku Hûn Exlaq Winda Bikin!",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 38,
+      "title": "Şîreta Mirovê Dîn li Textor",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 39,
+      "title": "Dînekî Zora Ebû Yûsif Bir",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 40,
+      "title": "Şêwirmendê Ehmeq",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 41,
+      "title": "Sê Peyvên Bi Hezar Zêrî",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 42,
+      "title": "Bila Ronahîya We Pêxistî Bimîne",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 43,
+      "title": "Kalemêrê Zana û Zîrek",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 44,
+      "title": "Paşayê Hazircewab",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 45,
+      "title": "Karê Aqil û Karê Dil",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 46,
+      "title": "Hinek Gotinên Îmam Cafer",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 47,
+      "title": "Kesayet / Şexsiyeta Mirovî ye",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 48,
+      "title": "Derew Xwediyê Xwe Dide Girtin",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 49,
+      "title": "Xezîneya Du Zilamên Salih",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 50,
+      "title": "Hicra Feqîyan û Tekya Sofîyan",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 51,
+      "title": "Li Gorî Aqlê Mirovan Bi Wan Re Biaxive",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 52,
+      "title": "Qencîya Li Dê û Bavan",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 53,
+      "title": "Çîrokeke Ku Hêvî û Serkeftinê Dibexşe",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 54,
+      "title": "Ev Ne Tenê Çîrok e!",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 55,
+      "title": "Zilam û Kesra",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 56,
+      "title": "Nûşîrewan û Bexçeyê Hinaran",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 57,
+      "title": "Îskender û Dîyojen",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 58,
+      "title": "De Binêre Ka Yê Fehmekor Kî Ye?",
+      "part": "Beşa 4: Zanîn, Hikmet, Alim û Gotin"
+    },
+    {
+      "n": 59,
+      "title": "Kurê Milûk û Mirovê Xizan",
+      "part": "Beşa 5: Dê û Bav, Malbat û Perwerde"
+    },
+    {
+      "n": 60,
+      "title": "Bavê Mino! Min Efû Bike",
+      "part": "Beşa 5: Dê û Bav, Malbat û Perwerde"
+    },
+    {
+      "n": 61,
+      "title": "Tu Ji Bavê Xwe re Çawa Bî, Kurê Te Jî Wê Ji Te re Wisa Be",
+      "part": "Beşa 5: Dê û Bav, Malbat û Perwerde"
+    },
+    {
+      "n": 62,
+      "title": "Zilamê Koçer û Dayika Wî",
+      "part": "Beşa 5: Dê û Bav, Malbat û Perwerde"
+    },
+    {
+      "n": 63,
+      "title": "Têcirê dewlemend û Tutiyê Wî",
+      "part": "Beşa 6: Nefs, Kibr, Dinya, Qenaet û Azadî"
+    },
+    {
+      "n": 64,
+      "title": "Mêzîn / Şehîn",
+      "part": "Beşa 6: Nefs, Kibr, Dinya, Qenaet û Azadî"
+    },
+    {
+      "n": 65,
+      "title": "Teqwaya Omerê Kurê Ebdulezîz",
+      "part": "Beşa 6: Nefs, Kibr, Dinya, Qenaet û Azadî"
+    },
+    {
+      "n": 66,
+      "title": "Encama Çavçilî û Timahiyê",
+      "part": "Beşa 6: Nefs, Kibr, Dinya, Qenaet û Azadî"
+    },
+    {
+      "n": 67,
+      "title": "Serpêhatiya Padîşah û Sê Keçên Wî",
+      "part": "Beşa 6: Nefs, Kibr, Dinya, Qenaet û Azadî"
+    },
+    {
+      "n": 68,
+      "title": "Cihê ku Tu Jê Hatî Hîç Ji Bîr Neke",
+      "part": "Beşa 6: Nefs, Kibr, Dinya, Qenaet û Azadî"
+    },
+    {
+      "n": 69,
+      "title": "Daristanên Efrîqayê",
+      "part": "Beşa 6: Nefs, Kibr, Dinya, Qenaet û Azadî"
+    },
+    {
+      "n": 70,
+      "title": "Şivanê Zana",
+      "part": "Beşa 6: Nefs, Kibr, Dinya, Qenaet û Azadî"
+    },
+    {
+      "n": 71,
+      "title": "Dûrbela",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 72,
+      "title": "Rûmeta Kedê û Xweparastina Ji parsekiyê",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 73,
+      "title": "Gotina Heq Li Ser Devê Yekî Dîn",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 74,
+      "title": "Bila Her Kes Qezenc Bike",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 75,
+      "title": "Hezkirin, Serkeftin û Dewlemendî",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 76,
+      "title": "Gelo Xêr e, Yan Şer e?",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 77,
+      "title": "Ev ê Jî Derbas Bibe Lo",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 78,
+      "title": "Pêşî Xêza Xwe Dirêj Bike",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 79,
+      "title": "Qawanoz û Du Îskan Çay",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 80,
+      "title": "Heta Ew Ji Fenê Hat, Ew Ji Gerefenê Hat",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 81,
+      "title": "Bilez Qerarê Nedin",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 82,
+      "title": "Sererastkirina Dinyayê",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 83,
+      "title": "Yê Bikire Jî Poşman e, Yê Nekire Jî",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 84,
+      "title": "Derseke Têr-ibret",
+      "part": "Beşa 7: Sebr, Hêvî, Serkeftin û Qerar"
+    },
+    {
+      "n": 85,
+      "title": "Dizê Bisosret!",
+      "part": "Beşa 8: Îman, Teqwa, Dua û Dil"
+    },
+    {
+      "n": 86,
+      "title": "Davika Şêr û Rovî",
+      "part": "Beşa 8: Îman, Teqwa, Dua û Dil"
+    },
+    {
+      "n": 87,
+      "title": "Nebî Silêman û Çivîka Perşikestî",
+      "part": "Beşa 8: Îman, Teqwa, Dua û Dil"
+    },
+    {
+      "n": 88,
+      "title": "Ji Bo ku Ez Ji Rêya Heq Dernekevim",
+      "part": "Beşa 8: Îman, Teqwa, Dua û Dil"
+    },
+    {
+      "n": 89,
+      "title": "Têkoşîna Qencî û Neqencîyê",
+      "part": "Beşa 8: Îman, Teqwa, Dua û Dil"
+    },
+    {
+      "n": 90,
+      "title": "Dîyarî; Qotiyeke Tije Ramûsan",
+      "part": "Beşa 8: Îman, Teqwa, Dua û Dil"
+    }
+  ]
+}

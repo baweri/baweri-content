@@ -1,51 +1,54 @@
 {
   "id": 7003,
-  "title": "Tewhîd",
-  "version": 1,
-  "ref": "fb0153768f3b1d1f1103ff4329efea78e5fe1a80",
+  "title": "Bingehên Baweriya Îslamê",
+  "version": 2,
   "chapters": [
     {
       "n": 1,
-      "title": "Pêşgotin"
+      "title": "Pêşgotina çapa sêyem"
     },
     {
       "n": 2,
-      "title": "Dînê Îslamê"
+      "title": "Pêşgotin"
     },
     {
       "n": 3,
-      "title": "Bingehên dînê Îslamê"
+      "title": "Dînê Îslamê"
     },
     {
       "n": 4,
-      "title": "Bingehên baweriya Îslamê"
+      "title": "Bingehên dînê Îslamê"
     },
     {
       "n": 5,
-      "title": "Riknê yekem: Baweriya bi Xwedê Teala"
+      "title": "Bingehên baweriya Îslamê"
     },
     {
       "n": 6,
-      "title": "Riknê duyem: Baweriya bi melaîketan"
+      "title": "Riknê yekem: Baweriya bi Xwedê Teala"
     },
     {
       "n": 7,
-      "title": "Riknê sêyem: Baweriya bi kitêbên Xwedê Teala"
+      "title": "Riknê duyem: Baweriya bi melaîketan"
     },
     {
       "n": 8,
-      "title": "Riknê çarem: Baweriya bi pêxember û resûlan"
+      "title": "Riknê sêyem: Baweriya bi kitêbên Xwedê Teala"
     },
     {
       "n": 9,
-      "title": "Riknê pêncem: Baweriya bi roja axretê"
+      "title": "Riknê çarem: Baweriya bi pêxember û resûlan"
     },
     {
       "n": 10,
-      "title": "Riknê şeşem: Baweriya bi qederê"
+      "title": "Riknê pêncem: Baweriya bi roja axretê"
     },
     {
       "n": 11,
+      "title": "Riknê şeşem: Baweriya bi qederê"
+    },
+    {
+      "n": 12,
       "title": "Hedefên baweriya Îslamê"
     }
   ]
