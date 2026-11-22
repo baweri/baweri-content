@@ -35,6 +35,7 @@ Everything here is public, and the app reads it as is. Change a file and push to
 | `language` | `tr`, `en`, `ar`, `ku` (Kurmancî), `ckb` (Soranî), `nb` (Norsk). |
 | `category` | One of the values below, or `null`. A book without one shows only under "All". |
 | `cover` | Cover image address, or `null` for a plain cover. |
+| `ownCover` | Optional: `true` to show the `cover` picture on the app's drawn book, in place of its cloth, for a book with a printed cover of its own. Without it, the app draws the cover. |
 | `hasText` | `true` once the book's text is in `books/{id}/` and it can be read in the app. |
 | `pdf` | Optional: where the book's PDF is, for a book read as printed rather than as text. These are the `pdf-v1` release's files in [baweri-books](https://github.com/baweri/baweri-books), since jsDelivr refuses a repository over 50 MB. |
 
