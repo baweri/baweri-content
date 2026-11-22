@@ -332,7 +332,8 @@
       "language": "ku",
       "category": "ilmihal",
       "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7001/cover.jpg",
-      "hasText": true
+      "hasText": true,
+      "ownCover": true
     },
     {
       "id": 7002,
@@ -341,7 +342,8 @@
       "language": "ku",
       "category": "ilmihal",
       "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7002/cover.jpg",
-      "hasText": true
+      "hasText": true,
+      "ownCover": true
     },
     {
       "id": 7003,
@@ -350,7 +352,8 @@
       "language": "ku",
       "category": "ilmihal",
       "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7003/cover.jpg",
-      "hasText": true
+      "hasText": true,
+      "ownCover": true
     },
     {
       "id": 7004,
@@ -359,7 +362,8 @@
       "language": "ku",
       "category": "hadis",
       "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7004/cover.jpg",
-      "hasText": true
+      "hasText": true,
+      "ownCover": true
     },
     {
       "id": 7005,
@@ -368,7 +372,8 @@
       "language": "ku",
       "category": "ilmihal",
       "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7005/cover.jpg",
-      "hasText": true
+      "hasText": true,
+      "ownCover": true
     },
     {
       "id": 7006,
@@ -377,7 +382,8 @@
       "language": "ku",
       "category": "ilmihal",
       "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7006/cover.jpg",
-      "hasText": true
+      "hasText": true,
+      "ownCover": true
     },
     {
       "id": 7007,
@@ -386,7 +392,8 @@
       "language": "ku",
       "category": "ilmihal",
       "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7007/cover.jpg",
-      "hasText": true
+      "hasText": true,
+      "ownCover": true
     },
     {
       "id": 7008,
@@ -395,7 +402,8 @@
       "language": "ku",
       "category": "ilmihal",
       "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7008/cover.jpg",
-      "hasText": true
+      "hasText": true,
+      "ownCover": true
     },
     {
       "id": 7009,
@@ -404,7 +412,8 @@
       "language": "tr",
       "category": "ilmihal",
       "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7009/cover.jpg",
-      "hasText": true
+      "hasText": true,
+      "ownCover": true
     },
     {
       "id": 7101,
