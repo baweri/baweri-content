@@ -416,6 +416,26 @@
       "ownCover": true
     },
     {
+      "id": 7010,
+      "title": "Quds’a Pîroz: Di Navbera Sê Dînan de",
+      "author": "Suzan Tansu Colemêrgî",
+      "language": "ku",
+      "category": "tarih",
+      "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7010/cover.jpg",
+      "hasText": true,
+      "ownCover": true
+    },
+    {
+      "id": 7011,
+      "title": "Semavi Dinlerde Kudüs",
+      "author": "Suzan Tansu Colemêrgî",
+      "language": "tr",
+      "category": "tarih",
+      "cover": "https://cdn.jsdelivr.net/gh/baweri/baweri-content@main/books/7011/cover.jpg",
+      "hasText": true,
+      "ownCover": true
+    },
+    {
       "id": 7101,
       "title": "Cînav di Zimanê Kurdî de",
       "author": "Deham Ebdulfettah",
